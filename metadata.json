@@ -1,0 +1,6 @@
+{
+  "name": "Meridian CRM",
+  "description": "Intelligent B2B CRM and sales automation workspace with pipeline intelligence, automated outreach cadences, and call transcript analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
